@@ -214,7 +214,7 @@ var DELIVERY = [
   { المعرف: 'الفواخر'، التسمية: 'الفواخر'، الرسوم: 30، التقدير: خطأ },
   { المعرف: 'عرب زاوية حاتم'، التصنيف: 'عرب زاوية حاتم'، الرسوم: 30، التوقيت الشرقي: خطأ },
   { المعرف: 'telah'، التصنيف: 'تلة'، الرسوم: 50، التقدير: خطأ },
-  { المعرف: 'سنيم'، التصنيف: 'صنين'، الرسوم: 50، التقدير: خطأ }
+  { المعرف: 'سنيم'، التسمية: 'صنين'، الرسوم: 50، التقدير: خطأ }
 ];
 فار واتساب = '201104450905';
 var PHONE_1 = '01002185665';
@@ -235,7 +235,7 @@ var geoStatus = 'idle';
     for (var i = 0; i < MENU[s].items.length; i++) {
       var it = MENU[s].items[i];
       إذا كان (it.id === id) {
-        إذا كان (it.price != null) إرجاع { name: it.name, price: it.price, size: undefined };
+        إذا كان (it.price != null) فسيتم إرجاع { name: it.name, price: it.price, size: undefined };
         var idx = Number(sizeIdx);
         return { name: it.name, price: it.prices[idx], size: PIZZA_SIZES[idx] };
       }
@@ -413,4 +413,4 @@ document.addEventListener('input', function (e) {
 يجعل()؛
 </script>
 </body>
-  </html>
+      </html>
