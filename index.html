@@ -204,9 +204,9 @@ var DELIVERY = [
   { id: 'el-kom', label: 'الكوم', fee: 30, est: true },
   { id: 'telah', label: 'تلة', fee: 50, est: true }
 ];
-var WHATSAPP = '201002185665';
-var PHONE_1 = '01104450905';
-var PHONE_2 = '01002185665';
+var WHATSAPP = '201104450905';
+var PHONE_1 = '01002185665';
+var PHONE_2 = '01104450905';
 
 var cart = {};
 var orderType = 'delivery';
@@ -386,7 +386,7 @@ function render() {
     '<a class="btn btn-primary" href="' + waHref(t) + '">ابعت الطلب واتساب</a>' +
     '<a class="btn btn-secondary" href="tel:+2' + PHONE_1 + '">اتصل بينا</a>' +
     '</div>' +
-    '<p class="caption">الطلب بيوصل للمطعم رسالة واتساب على رقمهم. أرقام الطلب: <bdi>' + PHONE_1 + '</bdi> أو <bdi>' + PHONE_2 + '</bdi></p>';
+    '<p class="caption">الطلب بيوصل للمطعم رسالة واتساب على رقمهم. أرقام الطلب: <bdi>' + PHONE_2 + '</bdi> (واتساب) أو <bdi>' + PHONE_1 + '</bdi> (اتصال)</p>';
 
   co.innerHTML = html;
 }
@@ -398,4 +398,4 @@ document.addEventListener('input', function (e) {
 render();
 </script>
 </body>
-</html>
+      </html>
